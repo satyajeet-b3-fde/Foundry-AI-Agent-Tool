@@ -1,0 +1,6 @@
+*.pdf binary
+*.pptx binary
+*.png binary
+*.py text eol=lf
+*.js text eol=lf
+*.csv text eol=lf
